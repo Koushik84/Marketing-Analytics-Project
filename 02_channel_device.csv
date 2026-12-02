@@ -1,0 +1,19 @@
+device,first_touch_medium,sessions,converting_sessions,conversion_rate_pct,revenue_usd
+desktop,organic,71068,744,1.05,57044.0
+mobile,organic,49050,580,1.18,45178.0
+desktop,(none),48651,619,1.27,45813.0
+desktop,referral,36839,595,1.62,49849.0
+mobile,(none),32968,435,1.32,32451.0
+desktop,<Other>,30171,289,0.96,20880.0
+mobile,referral,25291,438,1.73,31622.0
+mobile,<Other>,20692,203,0.98,14228.0
+desktop,(data deleted),13093,404,3.09,29191.0
+desktop,cpc,9120,98,1.07,6038.0
+mobile,(data deleted),9048,287,3.17,20443.0
+mobile,cpc,6136,52,0.85,2846.0
+tablet,organic,2723,23,0.84,1785.0
+tablet,(none),1840,25,1.36,1386.0
+tablet,referral,1394,23,1.65,2050.0
+tablet,<Other>,1195,14,1.17,362.0
+tablet,(data deleted),488,16,3.28,827.0
+tablet,cpc,362,3,0.83,172.0

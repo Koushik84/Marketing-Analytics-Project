@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.26,<2        # pyarrow 20 supports numpy 1.x; newer pyarrow needs numpy 2
+pyarrow==20.0.0       # required by streamlit tables
+matplotlib>=3.8
+plotly>=5.20
+streamlit>=1.40

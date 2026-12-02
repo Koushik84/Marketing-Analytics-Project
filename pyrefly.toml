@@ -1,0 +1,10 @@
+python-platform = "win32"
+site-package-path = [
+    "C:\\Users\\Koushik Raj Singh\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages"
+]
+search-path = [
+    "C:\\Users\\Koushik Raj Singh\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages"
+]
+
+[errors]
+missing-import = "ignore"

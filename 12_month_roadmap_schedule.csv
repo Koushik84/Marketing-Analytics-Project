@@ -1,0 +1,5 @@
+Quarter,Phase,Key Milestones & Deliverables,Primary KPI,Ownership,Timeline
+Q1,Foundations & Automation,"• Connect CRM platform to GA4 & backend\n• Deploy automated Day 0–14 email nurture flow\n• Target 365 Recent High-Spenders with dynamic cross-sell","Repeat email open rate > 38%, click-to-order > 4.5%",CRM Specialist / Analyst,Months 1–3
+Q2,Mobile & Gateway Merchandising,"• Integrate Google Pay 1-tap checkout on mobile\n• Launch post-checkout cross-sell on /ordercompleted.html\n• A/B test email incentive timing (Day 5 vs. Day 7 send)",Mobile repeat rate lifts from 6.9% → 8.2%,UX Lead / Frontend Eng,Months 4–6
+Q3,Channel Reallocation & Win-Back,"• Prune low-retention CPC keywords; shift to apparel/brand\n• Launch reactivation sequence for 1,925 Dormant One-Timers\n• Introduce VIP rewards tier for Champions ($200+ spenders)",Dormant win-back rate > 5.0%,PPC Lead / Growth Marketer,Months 7–9
+Q4,Scaling & Target Realization,"• Full-scale optimization of all automated flows\n• Review guardrail compliance (AOV maintained ≥ $68.60)\n• Final audit against 15.0% repeat revenue target",Repeat revenue share hits 15.0%,Head of E-Commerce / Sponsor,Months 10–12
